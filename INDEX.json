@@ -1,0 +1,1493 @@
+{
+  "repo": "https://github.com/Orlin345169964/Book",
+  "title": "Superae Aude",
+  "generated_at": "2026-12-31T20:55:24.224Z",
+  "chapter_count": 100,
+  "leftover_count": 27,
+  "note_parts": 21,
+  "entries": [
+    {
+      "id": "000_mysterious_shop_v_0_12",
+      "chapter": 0,
+      "group": "chapters",
+      "title": "📗Mysterious shop v. 0.12",
+      "file": "chapters/000_mysterious_shop_v_0_12.md",
+      "bytes": 19611,
+      "words": 3061,
+      "source_lines": "148-303",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "001_dairy_of_progress_v_0_12",
+      "chapter": 1,
+      "group": "chapters",
+      "title": "1. Dairy of progress 🐄🍼 v. 0.12",
+      "file": "chapters/001_dairy_of_progress_v_0_12.md",
+      "bytes": 13919,
+      "words": 2350,
+      "source_lines": "306-615",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "002_idea_seeder_v_0_12",
+      "chapter": 2,
+      "group": "chapters",
+      "title": "2. Idea seeder v. 0.12",
+      "file": "chapters/002_idea_seeder_v_0_12.md",
+      "bytes": 29914,
+      "words": 4540,
+      "source_lines": "618-1618",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "003_go_forth_and_multiply",
+      "chapter": 3,
+      "group": "chapters",
+      "title": "3. Go forth and multiply",
+      "file": "chapters/003_go_forth_and_multiply.md",
+      "bytes": 9786,
+      "words": 1441,
+      "source_lines": "1621-2155",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "004_character_names_and_character_background_v_0_11",
+      "chapter": 4,
+      "group": "chapters",
+      "title": "📑 Character names and Character background v 0.11",
+      "file": "chapters/004_character_names_and_character_background_v_0_11.md",
+      "bytes": 15196,
+      "words": 2257,
+      "source_lines": "2158-2461",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "005_the_library_v_0_1",
+      "chapter": 5,
+      "group": "chapters",
+      "title": "5. The Library 📚 v 0.1",
+      "file": "chapters/005_the_library_v_0_1.md",
+      "bytes": 17549,
+      "words": 2685,
+      "source_lines": "2464-2582",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "007_the_door_v_0_11",
+      "chapter": 7,
+      "group": "chapters",
+      "title": "7. The door 🚪v. 0.11",
+      "file": "chapters/007_the_door_v_0_11.md",
+      "bytes": 5026,
+      "words": 764,
+      "source_lines": "2585-2652",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "008_d_v_0_11",
+      "chapter": 8,
+      "group": "chapters",
+      "title": "8. D. v. 0.11",
+      "file": "chapters/008_d_v_0_11.md",
+      "bytes": 21262,
+      "words": 3187,
+      "source_lines": "2655-3145",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "009_tech_trees_groove_0_11",
+      "chapter": 9,
+      "group": "chapters",
+      "title": "📑 Tech trees groove 0.11",
+      "file": "chapters/009_tech_trees_groove_0_11.md",
+      "bytes": 29478,
+      "words": 4573,
+      "source_lines": "3148-3528",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "011_hi_dimensional_madnes_is_nothing_to_sneze_at",
+      "chapter": 11,
+      "group": "chapters",
+      "title": "11. Hi dimensional madnes is nothing To SNEze at",
+      "file": "chapters/011_hi_dimensional_madnes_is_nothing_to_sneze_at.md",
+      "bytes": 4220,
+      "words": 605,
+      "source_lines": "3531-3594",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "012_warning_v_0_12",
+      "chapter": 12,
+      "group": "chapters",
+      "title": "12 -☣️🧠 Warning v. 0.12",
+      "file": "chapters/012_warning_v_0_12.md",
+      "bytes": 31972,
+      "words": 5184,
+      "source_lines": "3597-3937",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "013_necoronomicon_v_0_11",
+      "chapter": 13,
+      "group": "chapters",
+      "title": "13. Necoronomicon v. 0.11",
+      "file": "chapters/013_necoronomicon_v_0_11.md",
+      "bytes": 30712,
+      "words": 4901,
+      "source_lines": "3940-4268",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "014_magic_exist_curses_cursed_and_blessed_names",
+      "chapter": 14,
+      "group": "chapters",
+      "title": "14. Magic exist? Curses? -) Cursed and blessed names",
+      "file": "chapters/014_magic_exist_curses_cursed_and_blessed_names.md",
+      "bytes": 3404,
+      "words": 470,
+      "source_lines": "4271-4332",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "015_the_beg_ginn_ing_of_all_w_v_0_1",
+      "chapter": 15,
+      "group": "chapters",
+      "title": "䷀ The Beg-ginn-ing of All W. v. 0.1",
+      "file": "chapters/015_the_beg_ginn_ing_of_all_w_v_0_1.md",
+      "bytes": 2357,
+      "words": 309,
+      "source_lines": "4335-4458",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "016_going_places_v_0_11",
+      "chapter": 16,
+      "group": "chapters",
+      "title": "16. Going places v. 0.11🌍🌎🌏🌋⛰️🗻🏕️🏖️🏜️🏝️🏞️🏔️🧭🥶",
+      "file": "chapters/016_going_places_v_0_11.md",
+      "bytes": 19487,
+      "words": 3048,
+      "source_lines": "4461-4665",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "017_low_on_hp_v_0_11",
+      "chapter": 17,
+      "group": "chapters",
+      "title": "17. Low on HP v. 0.11",
+      "file": "chapters/017_low_on_hp_v_0_11.md",
+      "bytes": 23956,
+      "words": 3665,
+      "source_lines": "4668-5208",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "018_nat_1_v_0_11",
+      "chapter": 18,
+      "group": "chapters",
+      "title": "18. Nat 1 🎲 v. 0.11",
+      "file": "chapters/018_nat_1_v_0_11.md",
+      "bytes": 6341,
+      "words": 1012,
+      "source_lines": "5211-5291",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "019_wait_there_is_app_for_that_v_0_1",
+      "chapter": 19,
+      "group": "chapters",
+      "title": "19. Wait, there is app for that./!/? v. 0.1",
+      "file": "chapters/019_wait_there_is_app_for_that_v_0_1.md",
+      "bytes": 1525,
+      "words": 225,
+      "source_lines": "5294-5348",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "020_2nd_chapter_its_draft_outline_notes_at_least_v_0",
+      "chapter": 20,
+      "group": "chapters",
+      "title": "20. 📗2nd chapter? Its draft? Outline? Notes at least? v. 0.1📑",
+      "file": "chapters/020_2nd_chapter_its_draft_outline_notes_at_least_v_0.md",
+      "bytes": 13585,
+      "words": 2285,
+      "source_lines": "5351-5538",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "021_chads_homo_caput_musculus_paladinus_v_0_1",
+      "chapter": 21,
+      "group": "chapters",
+      "title": "21. Chads - Homo caput musculus paladinus. v. 0.1 🛡️📑",
+      "file": "chapters/021_chads_homo_caput_musculus_paladinus_v_0_1.md",
+      "bytes": 9246,
+      "words": 1369,
+      "source_lines": "5541-5739",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "021_not_so_short_history_of_wizard_kind_v_0_1",
+      "chapter": 21,
+      "group": "chapters",
+      "title": "21. Not so Short history of wizard kind 📑 v. 0.1",
+      "file": "chapters/021_not_so_short_history_of_wizard_kind_v_0_1.md",
+      "bytes": 3146,
+      "words": 493,
+      "source_lines": "5742-5770",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "022_cursed_knowledge_the_wand_v_01",
+      "chapter": 22,
+      "group": "chapters",
+      "title": "22. Cursed Knowledge - The wand v. 01",
+      "file": "chapters/022_cursed_knowledge_the_wand_v_01.md",
+      "bytes": 7038,
+      "words": 1115,
+      "source_lines": "5773-5923",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "024_pick_your_poison_memetic_virology_v_0_11",
+      "chapter": 24,
+      "group": "chapters",
+      "title": "24. 📕☣️ Pick your poison - memetic virology 📑 v. 0.11",
+      "file": "chapters/024_pick_your_poison_memetic_virology_v_0_11.md",
+      "bytes": 8105,
+      "words": 1256,
+      "source_lines": "5926-5989",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "025_wizards_steeds_v_0_1",
+      "chapter": 25,
+      "group": "chapters",
+      "title": "25. 📕Wizards steeds 🦄📑 v. 0. 1",
+      "file": "chapters/025_wizards_steeds_v_0_1.md",
+      "bytes": 23487,
+      "words": 4004,
+      "source_lines": "5992-6525",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "026_boukensha_kyoukai_v_01",
+      "chapter": 26,
+      "group": "chapters",
+      "title": "26. 冒険者協会 Boukensha Kyoukai v. 01",
+      "file": "chapters/026_boukensha_kyoukai_v_01.md",
+      "bytes": 1361,
+      "words": 169,
+      "source_lines": "6528-6550",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "027_beware_the_fluffy_ones_0_1",
+      "chapter": 27,
+      "group": "chapters",
+      "title": "27. Beware the fluffy ones 0.1 📑",
+      "file": "chapters/027_beware_the_fluffy_ones_0_1.md",
+      "bytes": 34717,
+      "words": 5711,
+      "source_lines": "6553-6795",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "028_dig_site_v_0_11",
+      "chapter": 28,
+      "group": "chapters",
+      "title": "28. Dig site ⛏️🕳️ v. 0.11",
+      "file": "chapters/028_dig_site_v_0_11.md",
+      "bytes": 7181,
+      "words": 1181,
+      "source_lines": "6798-6859",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "029_school_hp_v_0_1",
+      "chapter": 29,
+      "group": "chapters",
+      "title": "29.📙 School hp v. 0.1",
+      "file": "chapters/029_school_hp_v_0_1.md",
+      "bytes": 15988,
+      "words": 2596,
+      "source_lines": "6862-7095",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "030_hopping_v_0_1",
+      "chapter": 30,
+      "group": "chapters",
+      "title": "30. Hopping v. 0.1",
+      "file": "chapters/030_hopping_v_0_1.md",
+      "bytes": 3048,
+      "words": 432,
+      "source_lines": "7098-7141",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "031_how_many_words_i_need_so_this_madnes_be_called_a",
+      "chapter": 31,
+      "group": "chapters",
+      "title": "31. How many words i need so this madnes be called a book exactly? V. 0.1",
+      "file": "chapters/031_how_many_words_i_need_so_this_madnes_be_called_a.md",
+      "bytes": 5255,
+      "words": 815,
+      "source_lines": "7144-7195",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "032_fly_my_pretties_fly_v_0_1",
+      "chapter": 32,
+      "group": "chapters",
+      "title": "32. \"Fly My Pretties, Fly!\"📖📜🏸🚀 v. 0.1",
+      "file": "chapters/032_fly_my_pretties_fly_v_0_1.md",
+      "bytes": 3495,
+      "words": 531,
+      "source_lines": "7198-7252",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "033_astra_le_exploration_pt_1_v_0_1",
+      "chapter": 33,
+      "group": "chapters",
+      "title": "33. Astra-le Exploration pt.1 v. 0.1",
+      "file": "chapters/033_astra_le_exploration_pt_1_v_0_1.md",
+      "bytes": 9475,
+      "words": 1534,
+      "source_lines": "7255-7366",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "034_bias_v_0_11",
+      "chapter": 34,
+      "group": "chapters",
+      "title": "34. Bias ? v. 0.11",
+      "file": "chapters/034_bias_v_0_11.md",
+      "bytes": 9954,
+      "words": 1632,
+      "source_lines": "7369-7534",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "035_mindquest_v_0_11",
+      "chapter": 35,
+      "group": "chapters",
+      "title": "35. MindQuest v. 0.11",
+      "file": "chapters/035_mindquest_v_0_11.md",
+      "bytes": 36266,
+      "words": 5430,
+      "source_lines": "7537-7854",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "036_late_night_madnes_v_0_1",
+      "chapter": 36,
+      "group": "chapters",
+      "title": "36. Late night madnes v. 0.1",
+      "file": "chapters/036_late_night_madnes_v_0_1.md",
+      "bytes": 91452,
+      "words": 12046,
+      "source_lines": "7857-10218",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "037_g_u_m_i_v_01",
+      "chapter": 37,
+      "group": "chapters",
+      "title": "37. G.U.M.I v.01 📑",
+      "file": "chapters/037_g_u_m_i_v_01.md",
+      "bytes": 54898,
+      "words": 7508,
+      "source_lines": "10221-10866",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "038_dudu_ner_af_an_nuteru_v_0_11",
+      "chapter": 38,
+      "group": "chapters",
+      "title": "38. Dudu Ner Af An Nuteru 📜 v. 0.11",
+      "file": "chapters/038_dudu_ner_af_an_nuteru_v_0_11.md",
+      "bytes": 6524,
+      "words": 895,
+      "source_lines": "10869-10955",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "039_book_cover_evolution_gallery_v_0_1",
+      "chapter": 39,
+      "group": "chapters",
+      "title": "39. Book cover evolution gallery v. 0.1",
+      "file": "chapters/039_book_cover_evolution_gallery_v_0_1.md",
+      "bytes": 1379,
+      "words": 190,
+      "source_lines": "10958-11003",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "041_wizards_and_corners_v_0_11",
+      "chapter": 41,
+      "group": "chapters",
+      "title": "41. Wizards and corners v. 0.11",
+      "file": "chapters/041_wizards_and_corners_v_0_11.md",
+      "bytes": 7411,
+      "words": 1173,
+      "source_lines": "11006-11182",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "042_under_bright_blue_screens_v_0_11",
+      "chapter": 42,
+      "group": "chapters",
+      "title": "42. Under bright blue screens 🟦🧑‍💻 v. 0.11",
+      "file": "chapters/042_under_bright_blue_screens_v_0_11.md",
+      "bytes": 17938,
+      "words": 2644,
+      "source_lines": "11185-11449",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "043_better_help_v_0_12",
+      "chapter": 43,
+      "group": "chapters",
+      "title": "43. Better help v. 0.12",
+      "file": "chapters/043_better_help_v_0_12.md",
+      "bytes": 9969,
+      "words": 1599,
+      "source_lines": "11452-11584",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "044_404_chapter_not_found_yet_v_0_11",
+      "chapter": 44,
+      "group": "chapters",
+      "title": "44. 404 chapter not found.. Yet v. 0.11",
+      "file": "chapters/044_404_chapter_not_found_yet_v_0_11.md",
+      "bytes": 13605,
+      "words": 2249,
+      "source_lines": "11587-11698",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "045_chapter_structure_style_v_0_1",
+      "chapter": 45,
+      "group": "chapters",
+      "title": "45. Chapter structure style v. 0.1",
+      "file": "chapters/045_chapter_structure_style_v_0_1.md",
+      "bytes": 25558,
+      "words": 3987,
+      "source_lines": "11701-11916",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "046_colors_of_magic_v_0_11",
+      "chapter": 46,
+      "group": "chapters",
+      "title": "46. Colors of magic 🎨📑v. 0.11",
+      "file": "chapters/046_colors_of_magic_v_0_11.md",
+      "bytes": 66315,
+      "words": 9699,
+      "source_lines": "11919-12514",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "047_unicorn_horn_want_v_0_11",
+      "chapter": 47,
+      "group": "chapters",
+      "title": "47. Unicorn horn want v. 0.11",
+      "file": "chapters/047_unicorn_horn_want_v_0_11.md",
+      "bytes": 75835,
+      "words": 9991,
+      "source_lines": "12517-13474",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "048_rayleigh_taylor_cthulhu_v_0_1",
+      "chapter": 48,
+      "group": "chapters",
+      "title": "48. Rayleigh-Taylor Cthulhu 🐙🍄‍🟫 v. 0.1",
+      "file": "chapters/048_rayleigh_taylor_cthulhu_v_0_1.md",
+      "bytes": 4667,
+      "words": 674,
+      "source_lines": "13477-13524",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "049_head_in_clouds_again_at_least_map_them_v_0_1",
+      "chapter": 49,
+      "group": "chapters",
+      "title": "49. Head in clouds again? At least map them. v. 0.1",
+      "file": "chapters/049_head_in_clouds_again_at_least_map_them_v_0_1.md",
+      "bytes": 1512,
+      "words": 156,
+      "source_lines": "13527-13578",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "050_re_curse_i_on_v_0_11",
+      "chapter": 50,
+      "group": "chapters",
+      "title": "50. Re-Curse-i-ON v. 0.11",
+      "file": "chapters/050_re_curse_i_on_v_0_11.md",
+      "bytes": 21371,
+      "words": 3543,
+      "source_lines": "13581-13955",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "051_now_in_2d_v_0_1",
+      "chapter": 51,
+      "group": "chapters",
+      "title": "51.📙Now in 2D v. 0.1",
+      "file": "chapters/051_now_in_2d_v_0_1.md",
+      "bytes": 4797,
+      "words": 803,
+      "source_lines": "13958-14014",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "052_thought_expediment_elemental_demonology_102_v_0_",
+      "chapter": 52,
+      "group": "chapters",
+      "title": "52. Thought expediment elemental demonology 102 v. 0.1",
+      "file": "chapters/052_thought_expediment_elemental_demonology_102_v_0_.md",
+      "bytes": 4008,
+      "words": 563,
+      "source_lines": "14017-14042",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "053_text_forms_kungfu_and_story_matrix_v_0_1",
+      "chapter": 53,
+      "group": "chapters",
+      "title": "53. Text forms kungfu and story matrix v. 0.1",
+      "file": "chapters/053_text_forms_kungfu_and_story_matrix_v_0_1.md",
+      "bytes": 57717,
+      "words": 1165,
+      "source_lines": "14045-14232",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "054_tooth_fairy_0_11",
+      "chapter": 54,
+      "group": "chapters",
+      "title": "54. Tooth fairy 🧚, 🧛 0.11",
+      "file": "chapters/054_tooth_fairy_0_11.md",
+      "bytes": 51125,
+      "words": 8146,
+      "source_lines": "14235-14820",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "055_accelerated_learning_program_v_0_11",
+      "chapter": 55,
+      "group": "chapters",
+      "title": "🧙🏻‍♂️ Accelerated learning program v. 0.11",
+      "file": "chapters/055_accelerated_learning_program_v_0_11.md",
+      "bytes": 13017,
+      "words": 1940,
+      "source_lines": "14823-15032",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "056_kfc_v_0_11",
+      "chapter": 56,
+      "group": "chapters",
+      "title": "56. KFC 🦖🐓🐦‍🔥📑v. 0.11",
+      "file": "chapters/056_kfc_v_0_11.md",
+      "bytes": 28921,
+      "words": 4927,
+      "source_lines": "15035-15499",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "057_i_know_thy_true_nature_v_0_1",
+      "chapter": 57,
+      "group": "chapters",
+      "title": "57. I know thy True nature 📑 v. 0.1",
+      "file": "chapters/057_i_know_thy_true_nature_v_0_1.md",
+      "bytes": 8696,
+      "words": 1317,
+      "source_lines": "15502-15679",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "058_demented_nexus_v_0_1",
+      "chapter": 58,
+      "group": "chapters",
+      "title": "58. DeMenTed Nexus v. 0.1",
+      "file": "chapters/058_demented_nexus_v_0_1.md",
+      "bytes": 2405,
+      "words": 347,
+      "source_lines": "15682-15798",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "059_epa_v_0_1",
+      "chapter": 59,
+      "group": "chapters",
+      "title": "59. EPA☣️🧑‍🏭🌐🔥 📑v. 0.1",
+      "file": "chapters/059_epa_v_0_1.md",
+      "bytes": 5959,
+      "words": 932,
+      "source_lines": "15801-15871",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "060_giga_chads_from_lake_mega_chad_v_0_1",
+      "chapter": 60,
+      "group": "chapters",
+      "title": "60. Giga Chads from Lake Mega Chad 💪😎🏄, 📑v. 0.1",
+      "file": "chapters/060_giga_chads_from_lake_mega_chad_v_0_1.md",
+      "bytes": 16264,
+      "words": 2429,
+      "source_lines": "15874-16010",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "061_eugene_s_chad_curse",
+      "chapter": 61,
+      "group": "chapters",
+      "title": "61. Eugene's - Chad curse 🫅 📑",
+      "file": "chapters/061_eugene_s_chad_curse.md",
+      "bytes": 9224,
+      "words": 1403,
+      "source_lines": "16013-16083",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "062_plasma_channelv_0_1",
+      "chapter": 62,
+      "group": "chapters",
+      "title": "62.䷲ Plasma channel⚡v. 0.1",
+      "file": "chapters/062_plasma_channelv_0_1.md",
+      "bytes": 2501,
+      "words": 335,
+      "source_lines": "16086-16172",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "063_mistborn_the_full_metal_one_v_0_1",
+      "chapter": 63,
+      "group": "chapters",
+      "title": "63. Mistborn the full metal one 📑v. 0.1",
+      "file": "chapters/063_mistborn_the_full_metal_one_v_0_1.md",
+      "bytes": 25345,
+      "words": 4081,
+      "source_lines": "16175-16419",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "064_platonic_and_metals_v_0_1",
+      "chapter": 64,
+      "group": "chapters",
+      "title": "64. Platonic and metals 📑 v. 0.1",
+      "file": "chapters/064_platonic_and_metals_v_0_1.md",
+      "bytes": 22558,
+      "words": 3360,
+      "source_lines": "16422-16871",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "065_v_0_1",
+      "chapter": 65,
+      "group": "chapters",
+      "title": "65. ⬜👀🧑‍💻 v. 0.1",
+      "file": "chapters/065_v_0_1.md",
+      "bytes": 39189,
+      "words": 6706,
+      "source_lines": "16874-17245",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "066_did_you_ever_asked_what_book_think_about_itself_",
+      "chapter": 66,
+      "group": "chapters",
+      "title": "66. Did you ever asked what book think about itself? Well i did. v. 0.1",
+      "file": "chapters/066_did_you_ever_asked_what_book_think_about_itself_.md",
+      "bytes": 11026,
+      "words": 1836,
+      "source_lines": "17248-17348",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "068_porimordial_word_soup_v_0_1",
+      "chapter": 68,
+      "group": "chapters",
+      "title": "68. Porimordial word soup v. 0.1",
+      "file": "chapters/068_porimordial_word_soup_v_0_1.md",
+      "bytes": 16473,
+      "words": 1606,
+      "source_lines": "17351-17625",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "067_chapter_66_owerflow_v_0_1",
+      "chapter": 67,
+      "group": "chapters",
+      "title": "67. Chapter 66. Owerflow v. 0.1",
+      "file": "chapters/067_chapter_66_owerflow_v_0_1.md",
+      "bytes": 643,
+      "words": 84,
+      "source_lines": "17628-17651",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "069_stuff_that_nightmares_are_made_of_v_0_1",
+      "chapter": 69,
+      "group": "chapters",
+      "title": "69. Stuff that nightmares are made of.📕☣️ v. 0.1",
+      "file": "chapters/069_stuff_that_nightmares_are_made_of_v_0_1.md",
+      "bytes": 1622,
+      "words": 209,
+      "source_lines": "17654-17681",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "070_taxonomy_v_0_11",
+      "chapter": 70,
+      "group": "chapters",
+      "title": "70. Taxonomy v. 0.11",
+      "file": "chapters/070_taxonomy_v_0_11.md",
+      "bytes": 86933,
+      "words": 12492,
+      "source_lines": "17684-18607",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "071_book_v_0_1",
+      "chapter": 71,
+      "group": "chapters",
+      "title": "71. Book v. 0.1",
+      "file": "chapters/071_book_v_0_1.md",
+      "bytes": 12659,
+      "words": 1776,
+      "source_lines": "18610-18817",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "072_shop_ch_3_v_0_1",
+      "chapter": 72,
+      "group": "chapters",
+      "title": "72. Shop Ch. 3 v. 0.1",
+      "file": "chapters/072_shop_ch_3_v_0_1.md",
+      "bytes": 137470,
+      "words": 24034,
+      "source_lines": "18820-19620",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "073_the_forge_v_0_1",
+      "chapter": 73,
+      "group": "chapters",
+      "title": "73. The Forge v. 0.1",
+      "file": "chapters/073_the_forge_v_0_1.md",
+      "bytes": 25501,
+      "words": 4138,
+      "source_lines": "19623-19752",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "074_jarhead_v_0_1",
+      "chapter": 74,
+      "group": "chapters",
+      "title": "74. Jarhead v. 0.1",
+      "file": "chapters/074_jarhead_v_0_1.md",
+      "bytes": 26217,
+      "words": 4204,
+      "source_lines": "19755-19966",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "075_wizard_secret_v_0_1_1",
+      "chapter": 75,
+      "group": "chapters",
+      "title": "75.📕 Wizard secret v. 0.1 1",
+      "file": "chapters/075_wizard_secret_v_0_1_1.md",
+      "bytes": 39004,
+      "words": 6137,
+      "source_lines": "19969-20474",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "076_wizard_onboarding_program_0_11",
+      "chapter": 76,
+      "group": "chapters",
+      "title": "76. 📕Wizard onboarding program 0.11",
+      "file": "chapters/076_wizard_onboarding_program_0_11.md",
+      "bytes": 55661,
+      "words": 8796,
+      "source_lines": "20477-21325",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "077_wizard_wierd_steeds_part_2_v_0_1",
+      "chapter": 77,
+      "group": "chapters",
+      "title": "77. Wizard wierd steeds part 2. v. 0.1",
+      "file": "chapters/077_wizard_wierd_steeds_part_2_v_0_1.md",
+      "bytes": 27579,
+      "words": 4474,
+      "source_lines": "21328-21524",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "078_ravens_v_0_1",
+      "chapter": 78,
+      "group": "chapters",
+      "title": "78. Ravens v. 0.1",
+      "file": "chapters/078_ravens_v_0_1.md",
+      "bytes": 114946,
+      "words": 18774,
+      "source_lines": "21527-21989",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "079_the_moonwalkers_v_0_11",
+      "chapter": 79,
+      "group": "chapters",
+      "title": "79. The Moonwalkers v. 0.11",
+      "file": "chapters/079_the_moonwalkers_v_0_11.md",
+      "bytes": 33234,
+      "words": 5346,
+      "source_lines": "21992-22209",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "080_rr_embed_limit_testing",
+      "chapter": 80,
+      "group": "chapters",
+      "title": "80. RR embed Limit testing",
+      "file": "chapters/080_rr_embed_limit_testing.md",
+      "bytes": 3045,
+      "words": 556,
+      "source_lines": "22212-22318",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "081_its_a_witch_v_0_11",
+      "chapter": 81,
+      "group": "chapters",
+      "title": "81. Its a witch v. 0.11",
+      "file": "chapters/081_its_a_witch_v_0_11.md",
+      "bytes": 5629,
+      "words": 754,
+      "source_lines": "22321-22385",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "082_creation_myths_v_0_1",
+      "chapter": 82,
+      "group": "chapters",
+      "title": "82. Creation myths 📑 v. 0.1",
+      "file": "chapters/082_creation_myths_v_0_1.md",
+      "bytes": 2588,
+      "words": 380,
+      "source_lines": "22388-22423",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "084_liber_ductionis_ad_proceduras_containmentes_vol_",
+      "chapter": 84,
+      "group": "chapters",
+      "title": "84. Liber Ductionis ad Proceduras Containmentes Vol.I v.0.1",
+      "file": "chapters/084_liber_ductionis_ad_proceduras_containmentes_vol_.md",
+      "bytes": 72633,
+      "words": 10858,
+      "source_lines": "22426-22950",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "085_palladin_route_fire_hhg_v_0_11",
+      "chapter": 85,
+      "group": "chapters",
+      "title": "85. Palladin route : Fire, HHG v. 0.11",
+      "file": "chapters/085_palladin_route_fire_hhg_v_0_11.md",
+      "bytes": 34100,
+      "words": 5477,
+      "source_lines": "22953-23205",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "086_reqiem_v_0_1",
+      "chapter": 86,
+      "group": "chapters",
+      "title": "86. ReQieM v. 0.1",
+      "file": "chapters/086_reqiem_v_0_1.md",
+      "bytes": 38715,
+      "words": 5817,
+      "source_lines": "23208-23388",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "087_shop_branch_n_6_v_0_1",
+      "chapter": 87,
+      "group": "chapters",
+      "title": "87. Shop branch n.6 v. 0.1",
+      "file": "chapters/087_shop_branch_n_6_v_0_1.md",
+      "bytes": 1972,
+      "words": 272,
+      "source_lines": "23391-23404",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "088_school_trip_to_land_of_ozz_v_0_1",
+      "chapter": 88,
+      "group": "chapters",
+      "title": "88. School trip to land of Ozz v. 0.1",
+      "file": "chapters/088_school_trip_to_land_of_ozz_v_0_1.md",
+      "bytes": 6025,
+      "words": 931,
+      "source_lines": "23407-23430",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "089_repo_man_v_0_11",
+      "chapter": 89,
+      "group": "chapters",
+      "title": "89. Repo man v. 0.11",
+      "file": "chapters/089_repo_man_v_0_11.md",
+      "bytes": 12865,
+      "words": 2056,
+      "source_lines": "23433-23540",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "090_expediments_log_v_0_1",
+      "chapter": 90,
+      "group": "chapters",
+      "title": "90. Expediments log v. 0.1",
+      "file": "chapters/090_expediments_log_v_0_1.md",
+      "bytes": 16360,
+      "words": 2216,
+      "source_lines": "23543-23794",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "091_warp_v_0_1",
+      "chapter": 91,
+      "group": "chapters",
+      "title": "91. Warp v. 0.1",
+      "file": "chapters/091_warp_v_0_1.md",
+      "bytes": 16769,
+      "words": 2217,
+      "source_lines": "23797-24049",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "092_hairy_balls_v_0_1",
+      "chapter": 92,
+      "group": "chapters",
+      "title": "92. Hairy balls v. 0.1",
+      "file": "chapters/092_hairy_balls_v_0_1.md",
+      "bytes": 10505,
+      "words": 1458,
+      "source_lines": "24052-24117",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "093_neural_gravity_v_0_1",
+      "chapter": 93,
+      "group": "chapters",
+      "title": "93. Neural gravity v. 0.1",
+      "file": "chapters/093_neural_gravity_v_0_1.md",
+      "bytes": 12524,
+      "words": 1683,
+      "source_lines": "24120-24280",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "094_npc_v_0_11",
+      "chapter": 94,
+      "group": "chapters",
+      "title": "94. NPC v. 0.11",
+      "file": "chapters/094_npc_v_0_11.md",
+      "bytes": 3992,
+      "words": 530,
+      "source_lines": "24283-24338",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "095_can_you_imagine_v_0_1",
+      "chapter": 95,
+      "group": "chapters",
+      "title": "95. Can you imagine? v. 0.1",
+      "file": "chapters/095_can_you_imagine_v_0_1.md",
+      "bytes": 35620,
+      "words": 5473,
+      "source_lines": "24341-24584",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "096_agricultrure_and_other_cultivations_v_0_1",
+      "chapter": 96,
+      "group": "chapters",
+      "title": "96. Agricultrure and other cultivations v.0.1",
+      "file": "chapters/096_agricultrure_and_other_cultivations_v_0_1.md",
+      "bytes": 79902,
+      "words": 11573,
+      "source_lines": "24587-25410",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "097_ex_nihilo_v_0_1",
+      "chapter": 97,
+      "group": "chapters",
+      "title": "97. Ex nihilo v. 0.1",
+      "file": "chapters/097_ex_nihilo_v_0_1.md",
+      "bytes": 17468,
+      "words": 2799,
+      "source_lines": "25413-25572",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "098_the_last_question_v_0_11",
+      "chapter": 98,
+      "group": "chapters",
+      "title": "98. The last Question v. 0.11",
+      "file": "chapters/098_the_last_question_v_0_11.md",
+      "bytes": 16639,
+      "words": 1715,
+      "source_lines": "25575-25767",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "099_the_last_answer_v_0_11",
+      "chapter": 99,
+      "group": "chapters",
+      "title": "99. The last Answer v. 0.11",
+      "file": "chapters/099_the_last_answer_v_0_11.md",
+      "bytes": 5500,
+      "words": 856,
+      "source_lines": "25770-25855",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "099_the_last_answer_v_0_11_v2",
+      "chapter": 99,
+      "group": "chapters",
+      "title": "99. The last Answer v. 0.11",
+      "file": "chapters/099_the_last_answer_v_0_11_v2.md",
+      "bytes": 5500,
+      "words": 856,
+      "source_lines": "25858-25943",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "099_the_last_answer_v_0_11_v3",
+      "chapter": 99,
+      "group": "chapters",
+      "title": "99. The last Answer v. 0.11",
+      "file": "chapters/099_the_last_answer_v_0_11_v3.md",
+      "bytes": 5500,
+      "words": 856,
+      "source_lines": "25946-26031",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "100_the_end_v_0_11",
+      "chapter": 100,
+      "group": "chapters",
+      "title": "100. The end v. 0.11",
+      "file": "chapters/100_the_end_v_0_11.md",
+      "bytes": 4366,
+      "words": 848,
+      "source_lines": "26034-26095",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "101_buffer_overflow_v_0_1",
+      "chapter": 101,
+      "group": "chapters",
+      "title": "101. Buffer overflow v. 0.1",
+      "file": "chapters/101_buffer_overflow_v_0_1.md",
+      "bytes": 4298,
+      "words": 668,
+      "source_lines": "26098-26169",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x101_spin_off_mad_scientist_diary_0_1",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "Spin-off: 📓 Mad Scientist Diary. 0.1",
+      "file": "leftovers/x101_spin_off_mad_scientist_diary_0_1.md",
+      "bytes": 17753,
+      "words": 2646,
+      "source_lines": "26172-26681",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x102_the_mighty_bush",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "The mighty bush🍄📑",
+      "file": "leftovers/x102_the_mighty_bush.md",
+      "bytes": 39042,
+      "words": 5866,
+      "source_lines": "26684-26998",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x103_xp",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "📙 XP",
+      "file": "leftovers/x103_xp.md",
+      "bytes": 7805,
+      "words": 1229,
+      "source_lines": "27001-27095",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x104_pre_creation",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "📑Pre-creation",
+      "file": "leftovers/x104_pre_creation.md",
+      "bytes": 59662,
+      "words": 8573,
+      "source_lines": "27098-28020",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x105_vampires_pt_2",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "🧙🏻‍♂️Vampires pt.2 🧛📑",
+      "file": "leftovers/x105_vampires_pt_2.md",
+      "bytes": 64474,
+      "words": 10411,
+      "source_lines": "28023-28575",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x106_onboarding_notes",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "Onboarding notes 📑",
+      "file": "leftovers/x106_onboarding_notes.md",
+      "bytes": 37086,
+      "words": 5863,
+      "source_lines": "28578-29123",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x107_banned_fun",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "☣️Banned fun📑",
+      "file": "leftovers/x107_banned_fun.md",
+      "bytes": 13290,
+      "words": 1990,
+      "source_lines": "29126-29234",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x108_onboarding_notes",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "☣️🚷📕Onboarding notes 📑",
+      "file": "leftovers/x108_onboarding_notes.md",
+      "bytes": 93977,
+      "words": 14453,
+      "source_lines": "29237-30302",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x109_cube",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "Cube☢️📑",
+      "file": "leftovers/x109_cube.md",
+      "bytes": 97839,
+      "words": 15784,
+      "source_lines": "30305-31087",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x110_no_in_tech_2",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "No ☢️ in 🪨⏳ (Tech 📑2)",
+      "file": "leftovers/x110_no_in_tech_2.md",
+      "bytes": 33323,
+      "words": 4834,
+      "source_lines": "31090-31394",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x111_going",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "Going ☢️📑",
+      "file": "leftovers/x111_going.md",
+      "bytes": 46791,
+      "words": 7107,
+      "source_lines": "31397-31775",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x112_broken_timelines_2_ubar",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "Broken Timelines 2-Ubar ☢️🚀📑",
+      "file": "leftovers/x112_broken_timelines_2_ubar.md",
+      "bytes": 122246,
+      "words": 18436,
+      "source_lines": "31778-32857",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x113_the_ravens",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "The ravens 📑",
+      "file": "leftovers/x113_the_ravens.md",
+      "bytes": 114147,
+      "words": 18609,
+      "source_lines": "32860-33522",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x114_untitled",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "🏜️🗿🍄",
+      "file": "leftovers/x114_untitled.md",
+      "bytes": 39188,
+      "words": 5804,
+      "source_lines": "33525-33762",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x115_untitled",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "🦡🍄",
+      "file": "leftovers/x115_untitled.md",
+      "bytes": 6243,
+      "words": 896,
+      "source_lines": "33765-33837",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x116_cognitive_energy_dynamics_in_textual_consumption",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "📓📖🎓📑 Cognitive Energy Dynamics in Textual Consumption",
+      "file": "leftovers/x116_cognitive_energy_dynamics_in_textual_consumption.md",
+      "bytes": 22661,
+      "words": 2901,
+      "source_lines": "33840-34041",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x117_cultivation_insights",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "Cultivation insights",
+      "file": "leftovers/x117_cultivation_insights.md",
+      "bytes": 24618,
+      "words": 3682,
+      "source_lines": "34044-34665",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x118_air_v_0_1_expediment_setup_stage_ai_notes",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "Air v 0.1 (expediment setup stage ai notes)",
+      "file": "leftovers/x118_air_v_0_1_expediment_setup_stage_ai_notes.md",
+      "bytes": 27934,
+      "words": 4150,
+      "source_lines": "34668-35185",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x119_ignition_point",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "Ignition point",
+      "file": "leftovers/x119_ignition_point.md",
+      "bytes": 27268,
+      "words": 3780,
+      "source_lines": "35188-35480",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x120_proto_chakras",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "Proto chakras",
+      "file": "leftovers/x120_proto_chakras.md",
+      "bytes": 7375,
+      "words": 1077,
+      "source_lines": "35483-35692",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x121_e8_soul",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "E8 Soul",
+      "file": "leftovers/x121_e8_soul.md",
+      "bytes": 44026,
+      "words": 6311,
+      "source_lines": "35695-36200",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x122_soul_interface",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "Soul interface",
+      "file": "leftovers/x122_soul_interface.md",
+      "bytes": 7793,
+      "words": 988,
+      "source_lines": "36203-36275",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x123_system_windows",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "System windows",
+      "file": "leftovers/x123_system_windows.md",
+      "bytes": 51528,
+      "words": 7270,
+      "source_lines": "36278-36758",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x124_attention_matrix",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "Attention matrix",
+      "file": "leftovers/x124_attention_matrix.md",
+      "bytes": 8418,
+      "words": 1250,
+      "source_lines": "36761-36833",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x125_superae_aude_youtube_multimedia_context_index_ba",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "SUPERAE AUDE — YOUTUBE & MULTIMEDIA CONTEXT INDEX (Batch 21)",
+      "file": "leftovers/x125_superae_aude_youtube_multimedia_context_index_ba.md",
+      "bytes": 8832,
+      "words": 1101,
+      "source_lines": "36836-36956",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x126_companion_playlists_splavlitovel_no_urls_inside_",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "COMPANION PLAYLISTS ([AUTHOR_PLAYLIST] — No URLs inside .txt)",
+      "file": "leftovers/x126_companion_playlists_splavlitovel_no_urls_inside_.md",
+      "bytes": 234,
+      "words": 0,
+      "source_lines": "36958-36958",
+      "status": "seed-v0.1"
+    },
+    {
+      "id": "x127_fate_book_trailer_public_27_videos",
+      "chapter": null,
+      "group": "leftovers",
+      "title": "1. Fate (Book trailer) — Public, 27 videos",
+      "file": "leftovers/x127_fate_book_trailer_public_27_videos.md",
+      "bytes": 1312,
+      "words": 202,
+      "source_lines": "36960-36988",
+      "status": "seed-v0.1"
+    }
+  ],
+  "notes": [
+    {
+      "file": "notes/seminar_part_01.md",
+      "bytes": 84796
+    },
+    {
+      "file": "notes/seminar_part_02.md",
+      "bytes": 85004
+    },
+    {
+      "file": "notes/seminar_part_03.md",
+      "bytes": 84880
+    },
+    {
+      "file": "notes/seminar_part_04.md",
+      "bytes": 84779
+    },
+    {
+      "file": "notes/seminar_part_05.md",
+      "bytes": 84955
+    },
+    {
+      "file": "notes/seminar_part_06.md",
+      "bytes": 84232
+    },
+    {
+      "file": "notes/seminar_part_07.md",
+      "bytes": 84766
+    },
+    {
+      "file": "notes/seminar_part_08.md",
+      "bytes": 84663
+    },
+    {
+      "file": "notes/seminar_part_09.md",
+      "bytes": 84961
+    },
+    {
+      "file": "notes/seminar_part_10.md",
+      "bytes": 84521
+    },
+    {
+      "file": "notes/seminar_part_11.md",
+      "bytes": 84788
+    },
+    {
+      "file": "notes/seminar_part_12.md",
+      "bytes": 84221
+    },
+    {
+      "file": "notes/seminar_part_13.md",
+      "bytes": 84916
+    },
+    {
+      "file": "notes/seminar_part_14.md",
+      "bytes": 84822
+    },
+    {
+      "file": "notes/seminar_part_15.md",
+      "bytes": 84961
+    },
+    {
+      "file": "notes/seminar_part_16.md",
+      "bytes": 84690
+    },
+    {
+      "file": "notes/seminar_part_17.md",
+      "bytes": 84634
+    },
+    {
+      "file": "notes/seminar_part_18.md",
+      "bytes": 84905
+    },
+    {
+      "file": "notes/seminar_part_19.md",
+      "bytes": 84690
+    },
+    {
+      "file": "notes/seminar_part_20.md",
+      "bytes": 85039
+    },
+    {
+      "file": "notes/seminar_part_21.md",
+      "bytes": 21331
+    }
+  ]
+}
